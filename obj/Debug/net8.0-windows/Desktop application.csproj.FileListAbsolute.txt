@@ -1,0 +1,16 @@
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\bin\Debug\net8.0-windows\Desktop application.exe
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\bin\Debug\net8.0-windows\Desktop application.deps.json
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\bin\Debug\net8.0-windows\Desktop application.runtimeconfig.json
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\bin\Debug\net8.0-windows\Desktop application.dll
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\bin\Debug\net8.0-windows\Desktop application.pdb
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\obj\Debug\net8.0-windows\Desktop_application.Form1.resources
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\obj\Debug\net8.0-windows\Desktop application.csproj.GenerateResource.cache
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\obj\Debug\net8.0-windows\Desktop application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\obj\Debug\net8.0-windows\Desktop application.AssemblyInfoInputs.cache
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\obj\Debug\net8.0-windows\Desktop application.AssemblyInfo.cs
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\obj\Debug\net8.0-windows\Desktop application.csproj.CoreCompileInputs.cache
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\obj\Debug\net8.0-windows\Desktop application.dll
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\obj\Debug\net8.0-windows\refint\Desktop application.dll
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\obj\Debug\net8.0-windows\Desktop application.pdb
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\obj\Debug\net8.0-windows\Desktop application.genruntimeconfig.cache
+C:\Users\jaisa\source\repos\Desktop application\Desktop application\obj\Debug\net8.0-windows\ref\Desktop application.dll
