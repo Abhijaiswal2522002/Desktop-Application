@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Desktop application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3d9f8c7f8dc39fee10305dd81577d17a8520b81d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Desktop application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Desktop application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
